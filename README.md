@@ -33,8 +33,6 @@ The website combines a premium dark interface with warm orange and golden accent
 | LocalStorage | Persistent favourite recipes |
 | Unsplash | Food photography |
 
-```
-
 ## 🎨 Design Highlights
 
 - Consistent Poppins typography throughout the website.
