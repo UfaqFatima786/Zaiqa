@@ -1,29 +1,137 @@
-# ZAiQA — The Taste of Pakistan
+# 🍲 ZAiQA – The Taste of Pakistan
 
-A responsive React recipe website focused on Pakistani cuisine. Built with Vite, React Router, GSAP and Lucide icons.
+**Discover the Rich Flavours of Pakistani Cuisine!**
 
-## Features
-- 20 Pakistani recipes with ingredients and step-by-step cooking methods
-- Recipe detail pages, cooking time, serving size and difficulty
-- Search, category filters and difficulty filters
-- Save/remove favourites with LocalStorage persistence
-- GSAP entrance and scroll animations
-- Responsive layout for mobile, tablet and desktop
-- Single Poppins font throughout; italic styling is disabled globally
-- Dark charcoal theme with warm orange and golden accents
+ZAiQA is a modern, responsive recipe website built with React, designed exclusively for Pakistani food lovers. Explore traditional Pakistani dishes, discover their ingredients, follow step-by-step cooking instructions, and save your favourite recipes in one place.
 
-## Run locally
+The website combines a premium dark interface with warm orange and golden accents to create an enjoyable recipe-browsing experience.
+
+## ✨ Features
+
+- 🍛 **20 Pakistani Recipes:** Explore a collection of traditional Pakistani dishes.
+- 🔍 **Smart Search:** Find recipes quickly using the search functionality.
+- 🗂️ **Category Filters:** Browse recipes by food categories.
+- 🎯 **Difficulty Filters:** Discover recipes based on cooking difficulty.
+- ❤️ **Favourite Recipes:** Save and remove your favourite dishes.
+- 💾 **LocalStorage:** Your favourite recipes remain saved after refreshing the page.
+- 📖 **Detailed Recipe Pages:** View ingredients, cooking methods, preparation time, serving sizes, and difficulty levels.
+- 🎬 **GSAP Animations:** Smooth entrance and scroll-based animations.
+- 📱 **Fully Responsive:** Optimized for desktop, tablet, and mobile devices.
+- 🌙 **Premium Dark UI:** Elegant charcoal background with warm orange and golden highlights.
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| Vite | Development and build tool |
+| React Router DOM | Page navigation |
+| JavaScript | Application functionality |
+| GSAP | Animations and interactions |
+| Lucide React | Icons |
+| CSS | Styling and responsive design |
+| LocalStorage | Persistent favourite recipes |
+| Unsplash | Food photography |
+
+## 📂 Project Structure
+
+```text
+Zaiqa/
+│
+├── public/
+│
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── data/
+│   │   └── recipes.js
+│   ├── pages/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.js
+└── README.md
+```
+
+## 🚀 Getting Started
+
+Follow these steps to run ZAiQA locally.
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/UfaqFatima786/Zaiqa.git
+```
+
+**2. Navigate to the project folder**
+
+```bash
+cd Zaiqa
+```
+
+**3. Install dependencies**
 
 ```bash
 npm install
+```
+
+**4. Start the development server**
+
+```bash
 npm run dev
 ```
 
-## Production build
+**5. Open in your browser**
+
+```text
+http://localhost:5173
+```
+
+## 📦 Production Build
+
+To create an optimized production build:
 
 ```bash
 npm run build
+```
+
+To preview the production build locally:
+
+```bash
 npm run preview
 ```
 
-Food photos are loaded from Unsplash and require an internet connection. Recipe content is local in `src/data/recipes.js` and can be edited there.
+## 🎨 Design Highlights
+
+- Consistent Poppins typography throughout the website.
+- Dark charcoal interface with orange and golden accents.
+- Clean and organized recipe layouts.
+- Smooth GSAP-powered animations.
+- Responsive cards and navigation.
+- User-friendly recipe browsing experience.
+
+## 🍽️ Recipe Experience
+
+ZAiQA makes discovering Pakistani food simple and enjoyable.
+
+Explore recipes, check ingredients, follow cooking instructions, and build your own collection of favourite dishes.
+
+**From traditional flavours to everyday meals, discover the taste of Pakistan with ZAiQA!**
+
+## 👩‍💻 Developer
+
+** Ufaq Fatima**
+
+Frontend Web Developer | Geography Graduate | Pakistan
+
+- GitHub: [@UfaqFatima786](https://github.com/UfaqFatima786)
+
+---
+
+⭐ If you like this project, consider giving the repository a star!
+
+**Made with ❤️ and passion for Pakistani cuisine.**
